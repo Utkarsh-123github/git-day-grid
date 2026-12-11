@@ -1,0 +1,15 @@
+{
+  "name": "github-work-activity",
+  "version": "1.0.0",
+  "description": "A minimal, auto-updating GitHub contribution card for your profile README. Show activity from another (e.g. work) account.",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "Utkarsh Tiwari (https://github.com/Utkarsh-123github)",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test tests/work-graph.test.mjs",
+    "generate": "node scripts/generate-work-graph.mjs",
+    "demo": "node scripts/generate-work-graph.mjs --demo --output docs"
+  }
+}
